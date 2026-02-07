@@ -1,0 +1,9 @@
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\bin\Debug\Evidence.exe.config
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\bin\Debug\Evidence.exe
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\bin\Debug\Evidence.pdb
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.csproj.AssemblyReference.cache
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.Properties.Resources.resources
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.csproj.GenerateResource.cache
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.csproj.CoreCompileInputs.cache
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.exe
+C:\Users\Naser\OneDrive\Desktop\Evidence\Evidence\obj\Debug\Evidence.pdb

@@ -1,0 +1,41 @@
+;Auto-generated Diamond Directive File. Can be deleted without harm.
+.Set CabinetNameTemplate=C:\Users\Naser\OneDrive\Desktop\Evidence\~FitnessSalesApp_Setup.CAB
+.Set CompressionType=LZX
+.Set CompressionLevel=7
+.Set InfFileName=C:\Users\Naser\OneDrive\Desktop\Evidence\~FitnessSalesApp_Setup_LAYOUT.INF
+.Set RptFileName=C:\Users\Naser\OneDrive\Desktop\Evidence\~FitnessSalesApp_Setup.RPT
+.Set MaxDiskSize=CDROM
+.Set ReservePerCabinetSize=0
+.Set InfCabinetLineFormat=*cab#*=Application Source Media,*cabfile*,0
+.Set Compress=on
+.Set CompressionMemory=21
+.Set DiskDirectoryTemplate=
+.Set Cabinet=ON
+.Set MaxCabinetSize=999999999
+.Set InfDiskHeader=
+.Set InfDiskLineFormat=
+.Set InfCabinetHeader=[SourceDisksNames]
+.Set InfFileHeader=
+.Set InfFileHeader1=[SourceDisksFiles]
+.Set InfFileLineFormat=*file*=*cab#*,,*size*,*csum*
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\ClosedXML.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\CsvHelper.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\DocumentFormat.OpenXml.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\ExcelNumberFormat.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\FitnessSalesApp.exe"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\FitnessSalesApp.exe.config"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\FitnessSalesApp.pdb"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\Microsoft.Bcl.AsyncInterfaces.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\Microsoft.Bcl.HashCode.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\Microsoft.Data.Sqlite.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\SQLitePCLRaw.batteries_v2.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\SQLitePCLRaw.core.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\SQLitePCLRaw.provider.dynamic_cdecl.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\System.Buffers.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\System.Memory.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\System.Numerics.Vectors.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\System.Runtime.CompilerServices.Unsafe.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\System.Threading.Tasks.Extensions.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\e_sqlite3.dll"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\install.bat"
+"C:\Users\Naser\OneDrive\Desktop\Evidence\FitnessSalesApp\FitnessSalesApp\bin\x64\Release\net472\launcher.cmd"

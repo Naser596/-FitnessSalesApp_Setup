@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "FitnessSalesApp",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/FitnessSalesApp/FitnessSalesApp/bin/Debug/net10.0-windows/FitnessSalesApp.exe",
+            "args": [],
+            "cwd": "${workspaceFolder}/FitnessSalesApp/FitnessSalesApp",
+            "stopAtEntry": false,
+            "console": "internalConsole"
+        }
+    ]
+}

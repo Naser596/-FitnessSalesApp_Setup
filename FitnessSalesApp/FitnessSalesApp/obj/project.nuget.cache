@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "lXc5DJYmtko=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Naser\\OneDrive\\Desktop\\Evidence\\FitnessSalesApp\\FitnessSalesApp\\FitnessSalesApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Naser\\.nuget\\packages\\closedxml\\0.96.0\\closedxml.0.96.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\csvhelper\\27.2.1\\csvhelper.27.2.1.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\documentformat.openxml\\2.16.0\\documentformat.openxml.2.16.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\excelnumberformat\\1.1.0\\excelnumberformat.1.1.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\1.0.0\\microsoft.bcl.asyncinterfaces.1.0.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\microsoft.bcl.hashcode\\1.0.0\\microsoft.bcl.hashcode.1.0.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\microsoft.data.sqlite\\3.1.32\\microsoft.data.sqlite.3.1.32.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\microsoft.data.sqlite.core\\3.1.32\\microsoft.data.sqlite.core.3.1.32.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.2\\sqlitepclraw.bundle_e_sqlite3.2.1.2.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\sqlitepclraw.core\\2.1.2\\sqlitepclraw.core.2.1.2.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.2\\sqlitepclraw.lib.e_sqlite3.2.1.2.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\sqlitepclraw.provider.dynamic_cdecl\\2.1.2\\sqlitepclraw.provider.dynamic_cdecl.2.1.2.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\system.buffers\\4.4.0\\system.buffers.4.4.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\system.numerics.vectors\\4.4.0\\system.numerics.vectors.4.4.0.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\4.5.2\\system.runtime.compilerservices.unsafe.4.5.2.nupkg.sha512",
+    "C:\\Users\\Naser\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.2\\system.threading.tasks.extensions.4.5.2.nupkg.sha512"
+  ],
+  "logs": []
+}
